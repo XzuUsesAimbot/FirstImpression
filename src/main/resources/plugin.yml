@@ -1,0 +1,18 @@
+name: FirstImpression
+version: 1.2.0
+author: XzuDev
+description: FirstImpression welcomes joining players with configurable chat, titles, sound, and particles.
+main: dev.xzudev.firstimpression.FirstImpressionPlugin
+api-version: "1.21"
+commands:
+  firstimpression:
+    description: Reload FirstImpression settings
+    aliases: [fi, welcomeplugin, wp]
+    usage: /<command> reload
+permissions:
+  firstimpression.reload:
+    description: Reload FirstImpression configuration
+    default: op
+  welcomeplugin.reload:
+    description: Legacy permission to reload FirstImpression configuration
+    default: op

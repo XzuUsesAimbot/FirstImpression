@@ -1,0 +1,43 @@
+# Existing installations keep their welcomeMessage. Missing or empty
+# audience-specific messages use welcomeMessage instead.
+welcomeMessage: '&aWelcome, {player}!'
+chat:
+  enabled: true
+  first-time: ''
+  returning: '&aWelcome back, {player}!'
+
+# Titles accept MiniMessage (including RGB and gradients) and legacy & codes.
+title:
+  enabled: true
+  text: '<gradient:#419aff:#ae60ff>Welcome, {player}!</gradient>'
+  bold: true
+  animate: true
+  fade-in-ticks: 10
+  stay-ticks: 60
+  fade-out-ticks: 20
+subtitle:
+  enabled: true
+  text: '<gradient:#ae60ff:#419aff>Enjoy your stay!</gradient>'
+  bold: false
+  animate: true
+
+# Shared by both lines. Only the first 200 ticks of stay can animate.
+gradient-animation:
+  cycles-per-second: 0.35 # 0-10; zero freezes the gradient
+  interval-ticks: 2 # 1-200
+
+sound:
+  enabled: true
+  key: minecraft:entity.player.levelup
+  volume: 0.6
+  pitch: 1.0
+
+# Private colored dust spiral in front of the joining player.
+particles:
+  enabled: true
+  delay-ticks: 20 # 0-1200; 20 ticks is normally one second
+  color-1: '#419aff'
+  color-2: '#ae60ff'
+  count: 96 # Density: 0-100 points over the entire spiral
+  radius: 0.65 # Maximum radius in blocks (0.1-1.5)
+  duration-ticks: 32 # 1-200
