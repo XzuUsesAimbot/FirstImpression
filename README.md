@@ -12,7 +12,7 @@
 ![Status](https://img.shields.io/badge/Status-Manually%20Tested-green)
 
 Developed by **XzuDev**
-
+[![Download](https://img.shields.io/badge/Download-FirstImpression%20v1.2.0-419aff?style=for-the-badge&logo=github)](https://github.com/XzuUsesAimbot/FirstImpression/releases/latest)
 [Features](#features) • [Showcase](#showcase) • [Installation](#installation) • [Commands](#commands)
 
 </div>
@@ -71,7 +71,7 @@ Modify your configuration and apply changes without restarting your Minecraft se
 ## Installation
 
 1. Visit the [Releases](../../releases) page.
-2. Download FirstImpression-1.2.0.jar when available.
+2. Download FirstImpression-1.2.0.jar.
 3. Place the JAR inside your server's plugins folder.
 4. Start your Minecraft server.
 5. Customize the generated config.yml.
