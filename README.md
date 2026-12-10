@@ -122,6 +122,15 @@ FirstImpression has been manually tested on Paper 1.21.11 with Java 21.
 
 Automated testing and large-server stress testing have not yet been performed.
 
+## License
+
+FirstImpression is licensed under the GNU General Public License v3.0.
+
+Copyright © 2026 XzuDev.
+
+See the [LICENSE](LICENSE) file for full license terms.
+
+
 ## Support
 
 Found a bug or have a suggestion?
